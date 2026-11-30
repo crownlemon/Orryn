@@ -262,3 +262,7 @@ Read Chapters 52, 63 and 66 directly; added three dated campaign event articles 
 ## Chapter chronology: opening journey and reciprocal navigation
 
 Re-read Chapters 1–10 and added three established 207 AC events (Elenei/Addam wedding, Sedgeford toll payment, and the written loan of Rook). Updated the existing marriage fact to Chapter 2 granularity. Retained Chapter 9's historical testimony as a report rather than confirmed history; excluded unselected options from event extraction. Added reciprocal event links on character and place articles via a shared component and updated the chronology and extraction inventory. Graph: 928 entities / 1767 facts. In-memory ID and provenance checks passed. Full build pending for this commit. Remaining: extract other played events systematically; audit choice prompts in the reader-facing archive without altering source texts. No main merge.
+
+## Connector-based acceptance checks (30 November 2026)
+
+Added `npm run check` to run knowledge validation, article validation, regional audit and Astro build in sequence. The GitHub contents API write succeeded on the development branch (commit aa6e1dcd8f7cb91ad5a00ed7e93db24b638ce348); local checkout is not required for this route. The existing push-triggered workflow remains the CI authority. Build success is not yet verified. Next: verify push CI, then continue source-backed chapter extraction from Chapter 11. No main merge.
